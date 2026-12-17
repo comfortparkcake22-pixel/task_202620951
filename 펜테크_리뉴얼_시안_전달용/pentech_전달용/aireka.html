@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>에어레카 (드론·AI 외벽 균열 진단) | 펜테크 (리뉴얼 시안)</title>
+<link rel="stylesheet" href="assets/fonts/pretendard/pretendard.css">
+<link rel="stylesheet" href="css/style.css?v=20261221g">
+</head>
+<body class="sub">
+
+<a class="skip" href="#main">본문 바로가기</a>
+
+<!-- ===== 헤더: 메뉴를 햄버거 안에 숨기지 않고 바로 보이게 + 문의 버튼 고정 ===== -->
+<header class="hd" id="hd">
+  <div class="in hd-in">
+    <a href="index.html" class="logo"><img src="assets/pentech/images/common/logo_color.webp" alt="(주)펜테크 Paint Technology"></a>
+    <nav class="gnb" id="gnb" aria-label="주 메뉴">
+      <a href="aireka.html" aria-current="page">에어레카<span class="new">NEW</span></a>
+      <a href="tech.html">기술공법</a>
+      <a href="cases.html">시공사례</a>
+      <a href="about.html">회사소개</a>
+      <a href="contact.html">고객지원</a>
+    </nav>
+    <div class="hd-r">
+      <button class="burger" id="burger" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mega"><span></span></button>
+    </div>
+  </div>
+
+  <!-- 메가 메뉴: 메뉴마다 "이럴 때 누르세요" 한 줄 설명 + 하위 메뉴
+       (제품명보다 고객의 상황을 먼저 보여줘서 50대 고객도 바로 이해하도록) -->
+  <div class="mega" id="mega">
+    <div class="in mega-in">
+      <div class="col">
+        <p class="lead">드론·AI 외벽 점검이 궁금하다면</p>
+        <a href="aireka.html">에어레카 <small>드론·AI 균열 진단</small></a>
+        <a href="contact.html">외벽 점검 문의</a>
+      </div>
+      <div class="col">
+        <p class="lead">우리 건물 어디가 문제인지 고르고</p>
+        <a href="roofguard.html">옥상 · 지붕 방수 <small>루프가드</small></a>
+        <a href="wallterguard.html">외벽 보수 · 방수 <small>월터가드</small></a>
+        <a href="penterguard.html">지하주차장 바닥 <small>펜터가드</small></a>
+        <a href="roadguard.html">미끄럼 방지 <small>로드가드</small></a>
+        <a href="polyurea.html">친환경 방수재 <small>폴리우레아</small></a>
+      </div>
+      <div class="col">
+        <p class="lead">고치기 전과 후를 직접 보고</p>
+        <a href="cases.html?cat=roof" data-cat="roof">지붕 시공사례</a>
+        <a href="cases.html?cat=wall" data-cat="wall">외벽 시공사례</a>
+        <a href="cases.html?cat=floor" data-cat="floor">바닥 시공사례</a>
+        <a href="cases.html">유튜브 영상</a>
+      </div>
+      <div class="col">
+        <p class="lead">믿을 수 있는 회사인지 보고</p>
+        <a href="about.html">회사소개</a>
+        <a href="about.html#proof">특허증 · 인증서</a>
+        <a href="history.html">연혁</a>
+        <a href="news.html">언론보도</a>
+      </div>
+      <div class="col">
+        <p class="lead">궁금한 건 바로 물어보세요</p>
+        <a href="contact.html">상담 · 견적 문의</a>
+        <a href="contact.html#partner">협약 시공사 모집</a>
+        <a href="faq.html">자주 묻는 질문</a>
+        <a href="catalog.html">제품 카탈로그</a>
+        <a href="download.html">자료실 <small>시방서 PDF</small></a>
+        <span class="tel-line">전화 상담 <b>1599-7041</b></span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ===== 에어레카: 신기술을 상단에서 크게 (작동 3단계 + 언론 보도)
+     출처: pentech.kr 월터가드 페이지 'AI 균열진단 시스템', 언론보도 목록 ===== -->
+<section class="aireka" id="airreka" aria-labelledby="airTit">
+  <div class="in">
+    <nav class="crumb" aria-label="현재 위치"><a href="index.html">홈</a><span aria-hidden="true">›</span><span>에어레카</span></nav>
+    <div class="air-top">
+      <div>
+        <p class="air-tag"><span>NEW</span>펜테크 신기술</p>
+        <h1 id="airTit"><span class="air-name">에어레카 <small>AIREKA</small></span>드론이 찍고,<br>AI가 균열을 찾습니다</h1>
+        <p class="air-lead">사람이 줄에 매달려 눈으로 보던 외벽 점검을 드론과 AI가 대신합니다. 균열 위치·길이·심각도를 자동으로 분석해, 고쳐야 할 곳만 정확히 고칩니다.</p>
+        <div class="air-acts">
+          <a href="contact.html" class="btn point">외벽 점검 문의하기 →</a>
+          <a href="wallterguard.html" class="btn line">외벽 보수 공법 보기</a>
+        </div>
+      </div>
+      <!-- 드론 외벽 촬영 (픽토그램 인터랙션): 드론이 마우스를 따라 날며 아래 외벽을 촬영 프레임으로 비춤.
+           프레임 안에서만 확대된 외벽과 균열(심각도 색)이 보이고, 찾은 균열은 건물에 표시가 남음.
+           마우스가 없을 땐 드론이 혼자 천천히 날며 훑음 -->
+      <figure class="air-img ar-scan" id="arScan">
+        <svg viewBox="0 0 480 360" role="img" aria-label="드론이 아파트 외벽 사진 위를 날며 촬영하면 균열이 색으로 표시되는 그림">
+          <defs><clipPath id="arLensClip"><rect id="arClipR" width="124" height="96" rx="10"/></clipPath></defs>
+          <g id="arBase"></g>
+          <g id="arFound"></g>
+          <polygon id="arBeam"/>
+          <g clip-path="url(#arLensClip)"><rect id="arLensBg" width="124" height="96" fill="#fff"/><g id="arMag"></g></g>
+          <g id="arFrame"><rect id="arFrameR" width="124" height="96" rx="10" fill="none"/><path id="arCorners" fill="none"/><circle id="arRec" r="4"/></g>
+          <g id="arDrone">
+            <line x1="-40" y1="0" x2="40" y2="0" class="arm"/>
+            <line x1="-34" y1="-4" x2="-34" y2="2" class="arm"/><line x1="34" y1="-4" x2="34" y2="2" class="arm"/>
+            <ellipse class="rotor" cx="-34" cy="-6" rx="17" ry="3.4"/><ellipse class="rotor" cx="34" cy="-6" rx="17" ry="3.4"/>
+            <rect x="-17" y="-8" width="34" height="18" rx="7" class="body"/>
+            <circle cx="0" cy="14" r="5.5" class="cam"/>
+          </g>
+          <g id="arTag" opacity="0"><rect rx="8" height="30"/><circle r="5" cx="14" cy="15"/><text x="26" y="20"></text></g>
+        </svg>
+        <figcaption>
+          <span class="ar-hint">마우스를 움직여 드론으로 외벽을 촬영해 보세요</span>
+          <span class="ar-count">찾은 균열 <b id="arCount">0</b> / <i id="arTotal">0</i></span>
+        </figcaption>
+        <ul class="ar-legend" aria-label="균열 폭 구분"><li class="s0">미세 &lt;0.3mm</li><li class="s1">중간 0.3~1mm</li><li class="s2">대 1~5mm</li><li class="s3">특대 ≥5mm</li></ul>
+      </figure>
+    </div>
+
+    <!-- 작동 3단계: 단계마다 실제 사진 (출처: pentech.kr 언론보도 게시물 사진) -->
+    <h2 class="air-sub">에어레카는 이렇게 점검합니다</h2>
+    <ol class="air-steps has-img">
+      <li>
+        <figure class="air-pic-wrap"><svg class="air-pic" viewBox="0 0 400 300" role="img" aria-label="드론이 아파트 외벽을 촬영하는 그림">
+  <rect x="150" y="70" width="210" height="220" rx="6" fill="rgba(255,255,255,.04)" stroke="#fff" stroke-opacity=".9" stroke-width="2"/><rect x="168.6" y="88.0" width="30.4" height="24.0" rx="3" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.5"/><rect x="216.1" y="88.0" width="30.4" height="24.0" rx="3" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.5"/><rect x="263.6" y="88.0" width="30.4" height="24.0" rx="3" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.5"/><rect x="311.1" y="88.0" width="30.4" height="24.0" rx="3" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.5"/><rect x="168.6" y="128.0" width="30.4" height="24.0" rx="3" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.5"/><rect x="216.1" y="128.0" width="30.4" height="24.0" rx="3" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.5"/><rect x="263.6" y="128.0" width="30.4" height="24.0" rx="3" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.5"/><rect x="311.1" y="128.0" width="30.4" height="24.0" rx="3" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.5"/><rect x="168.6" y="168.0" width="30.4" height="24.0" rx="3" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.5"/><rect x="216.1" y="168.0" width="30.4" height="24.0" rx="3" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.5"/><rect x="263.6" y="168.0" width="30.4" height="24.0" rx="3" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.5"/><rect x="311.1" y="168.0" width="30.4" height="24.0" rx="3" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.5"/><rect x="168.6" y="208.0" width="30.4" height="24.0" rx="3" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.5"/><rect x="216.1" y="208.0" width="30.4" height="24.0" rx="3" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.5"/><rect x="263.6" y="208.0" width="30.4" height="24.0" rx="3" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.5"/><rect x="311.1" y="208.0" width="30.4" height="24.0" rx="3" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.5"/><rect x="168.6" y="248.0" width="30.4" height="24.0" rx="3" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.5"/><rect x="216.1" y="248.0" width="30.4" height="24.0" rx="3" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.5"/><rect x="263.6" y="248.0" width="30.4" height="24.0" rx="3" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.5"/><rect x="311.1" y="248.0" width="30.4" height="24.0" rx="3" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.5"/>
+  <polygon points="96,104 104,104 330,150 330,250 180,250" fill="#7fe3b0" fill-opacity=".12"/>
+  <path d="M180 150h18M180 150v18M330 150h-18M330 150v18M180 250h18M180 250v-18M330 250h-18M330 250v-18" stroke="#7fe3b0" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="194" cy="164" r="4" fill="#ff4d4d"/>
+  <path d="M226 186l7 10-5 9 8 9" fill="none" stroke="#f2c230" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(100 88)" stroke="#fff" stroke-linecap="round" fill="none">
+    <line x1="-46" y1="0" x2="46" y2="0" stroke-width="4"/>
+    <line x1="-38" y1="-5" x2="-38" y2="2" stroke-width="4"/><line x1="38" y1="-5" x2="38" y2="2" stroke-width="4"/>
+    <ellipse cx="-38" cy="-8" rx="20" ry="4" stroke-width="3"/><ellipse cx="38" cy="-8" rx="20" ry="4" stroke-width="3"/>
+    <rect x="-19" y="-9" width="38" height="20" rx="8" fill="#fff" stroke="none"/>
+    <circle cx="0" cy="16" r="6" fill="#14183a" stroke-width="2.5"/>
+  </g>
+</svg></figure>
+        <span>01</span><b>드론 촬영</b><p>아파트 외벽을 드론으로 촬영합니다. 사람이 줄에 매달릴 필요가 없어 안전하고 빠릅니다.</p>
+      </li>
+      <li>
+        <figure class="air-pic-wrap"><svg class="air-pic" viewBox="0 0 400 300" role="img" aria-label="AI가 외벽 사진에서 균열을 찾아 색과 상자로 표시한 분석 화면 그림">
+  <rect x="24" y="28" width="352" height="244" rx="14" fill="rgba(255,255,255,.05)" stroke="#fff" stroke-opacity=".7" stroke-width="2"/>
+  <line x1="24" y1="56" x2="376" y2="56" stroke="#fff" stroke-opacity=".35" stroke-width="1.5"/>
+  <circle cx="42" cy="42" r="4" fill="#fff" fill-opacity=".5"/><circle cx="56" cy="42" r="4" fill="#fff" fill-opacity=".5"/><circle cx="70" cy="42" r="4" fill="#fff" fill-opacity=".5"/>
+  <g><rect x="40" y="72" width="92" height="28" rx="6" fill="rgba(255,255,255,0.16)"/><circle cx="54" cy="86" r="5" fill="#e0457b"/><rect x="66" y="82" width="52" height="8" rx="4" fill="#fff" fill-opacity=".55"/><rect x="40" y="110" width="92" height="28" rx="6" fill="rgba(255,255,255,0.07)"/><circle cx="54" cy="124" r="5" fill="#ff8a2a"/><rect x="66" y="120" width="44" height="8" rx="4" fill="#fff" fill-opacity=".55"/><rect x="40" y="148" width="92" height="28" rx="6" fill="rgba(255,255,255,0.07)"/><circle cx="54" cy="162" r="5" fill="#f2c230"/><rect x="66" y="158" width="56" height="8" rx="4" fill="#fff" fill-opacity=".55"/><rect x="40" y="186" width="92" height="28" rx="6" fill="rgba(255,255,255,0.07)"/><circle cx="54" cy="200" r="5" fill="#35c46a"/><rect x="66" y="196" width="38" height="8" rx="4" fill="#fff" fill-opacity=".55"/><rect x="40" y="224" width="92" height="28" rx="6" fill="rgba(255,255,255,0.07)"/><circle cx="54" cy="238" r="5" fill="#f2c230"/><rect x="66" y="234" width="48" height="8" rx="4" fill="#fff" fill-opacity=".55"/></g>
+  <rect x="148" y="72" width="212" height="184" rx="6" fill="rgba(255,255,255,.04)" stroke="#fff" stroke-opacity=".55" stroke-width="2"/><rect x="166.6" y="90.2" width="30.7" height="24.6" rx="3" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.5"/><rect x="214.6" y="90.2" width="30.7" height="24.6" rx="3" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.5"/><rect x="262.6" y="90.2" width="30.7" height="24.6" rx="3" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.5"/><rect x="310.6" y="90.2" width="30.7" height="24.6" rx="3" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.5"/><rect x="166.6" y="131.2" width="30.7" height="24.6" rx="3" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.5"/><rect x="214.6" y="131.2" width="30.7" height="24.6" rx="3" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.5"/><rect x="262.6" y="131.2" width="30.7" height="24.6" rx="3" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.5"/><rect x="310.6" y="131.2" width="30.7" height="24.6" rx="3" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.5"/><rect x="166.6" y="172.2" width="30.7" height="24.6" rx="3" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.5"/><rect x="214.6" y="172.2" width="30.7" height="24.6" rx="3" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.5"/><rect x="262.6" y="172.2" width="30.7" height="24.6" rx="3" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.5"/><rect x="310.6" y="172.2" width="30.7" height="24.6" rx="3" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.5"/><rect x="166.6" y="213.2" width="30.7" height="24.6" rx="3" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.5"/><rect x="214.6" y="213.2" width="30.7" height="24.6" rx="3" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.5"/><rect x="262.6" y="213.2" width="30.7" height="24.6" rx="3" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.5"/><rect x="310.6" y="213.2" width="30.7" height="24.6" rx="3" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.5"/>
+  <path d="M176 100l8 10-6 10 9 10-4 12" fill="none" stroke="#e0457b" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="166" y="94" width="30" height="54" rx="4" fill="none" stroke="#e0457b" stroke-width="2" stroke-dasharray="5 4"/>
+  <path d="M262 168l10 4 8-4 10 6 9-3" fill="none" stroke="#ff8a2a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="256" y="158" width="50" height="24" rx="4" fill="none" stroke="#ff8a2a" stroke-width="2" stroke-dasharray="5 4"/>
+  <path d="M318 206l6 9-5 8 6 9" fill="none" stroke="#f2c230" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M196 222l8 3 7-3 8 4" fill="none" stroke="#35c46a" stroke-width="2.6" stroke-linecap="round"/>
+</svg></figure>
+        <span>02</span><b>AI 균열 분석</b><p>찍은 사진에서 AI가 균열의 위치·길이·심각도를 자동으로 찾아 표시합니다.</p>
+      </li>
+      <li>
+        <figure class="air-pic-wrap"><svg class="air-pic" viewBox="0 0 400 300" role="img" aria-label="시공 전과 후의 외벽 상태를 나란히 비교한 리포트 그림">
+  <rect x="70" y="22" width="260" height="262" rx="12" fill="#fff"/>
+  <rect x="94" y="44" width="120" height="10" rx="5" fill="#14183a"/>
+  <rect x="94" y="62" width="80" height="7" rx="3.5" fill="#c5cad8"/>
+  <g>
+    <rect x="94" y="86" width="100" height="96" rx="8" fill="#eef1f8"/>
+    <rect x="206" y="86" width="100" height="96" rx="8" fill="#eef1f8"/>
+    <path d="M122 102l7 10-5 9 8 10-4 12" fill="none" stroke="#e0457b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M150 140l9 3 7-4 9 5" fill="none" stroke="#ff8a2a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M166 104l5 8-4 7" fill="none" stroke="#f2c230" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="256" cy="134" r="22" fill="#35c46a"/>
+    <path d="M245 134l8 8 15-16" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="144" y="200" text-anchor="middle" font-size="14" font-weight="800" fill="#5b6275">시공 전</text>
+    <text x="256" y="200" text-anchor="middle" font-size="14" font-weight="800" fill="#5b6275">시공 후</text>
+  </g>
+  <rect x="94" y="218" width="212" height="8" rx="4" fill="#d5d9e6"/><rect x="94" y="236" width="170" height="8" rx="4" fill="#d5d9e6"/><rect x="94" y="254" width="190" height="8" rx="4" fill="#d5d9e6"/>
+</svg></figure>
+        <span>03</span><b>전·후 비교 리포트</b><p>보수 범위를 과잉·누락 없이 정하고, 시공 전·후를 비교한 리포트로 남겨드립니다.</p>
+      </li>
+    </ol>
+
+    <!-- 현장 기록: 실증 · 박람회 · 출범식 · 특허 -->
+    <h2 class="air-sub">현장에서 먼저 확인된 기술입니다</h2>
+    <ul class="air-proof">
+      <li><img src="assets/pentech/upload/board/1793590381_QDn6xV_0.jpeg" alt="" loading="lazy"><b>공동주택관리산업전</b><span>드론·AI 외벽 진단 기술을 관리 현장에 선보였습니다</span></li>
+      <li><img src="assets/pentech/upload/board/1796624507_LiduAy_0.jpg" alt="" loading="lazy"><b>에어레카 3.0 출범</b><span>AI 외벽 유지관리 플랫폼으로 공식 출범했습니다</span></li>
+      <li class="is-doc"><span class="doc"><img src="assets/pentech/upload/certification/1793588970_bwjw1j_0.png" alt="특허증: 건축물 외관 검사 시스템" loading="lazy"></span><b>특허 3건</b><span>외벽 유지관리 플랫폼 핵심 특허를 확보했습니다</span></li>
+    </ul>
+
+    <div class="air-press">
+      <p>언론이 주목한 기술</p>
+      <ul>
+        <li><a href="news.html"><small>머니투데이</small>펜테크·넥스비전랩, 건물 외벽 유지관리 플랫폼 '에어레카' 특허 3건</a></li>
+        <li><a href="news.html"><small>아파트관리신문</small>펜테크, 드론·AI 활용한 아파트 외벽 진단 기술 선보여</a></li>
+        <li><a href="news.html"><small>아파트관리신문</small>AI·드론 외벽 진단 기술 무료로 체험한다</a></li>
+      </ul>
+      <a class="air-press-more" href="news.html">언론보도 전체 보기 →</a>
+    </div>
+  </div>
+</section>
+<!-- ===== 문의 안내 ===== -->
+<section class="page-cta">
+  <div class="in">
+    <div class="sub-cta">
+      <div><b>우리 아파트 외벽, 에어레카로 점검해 보세요</b><span>드론 촬영부터 전·후 비교 리포트까지 담당자가 직접 안내합니다. 전화 1599-7041</span></div>
+      <a href="contact.html" class="btn point">상담 · 견적 문의하기 →</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="ft">
+  <div class="in">
+    <img src="assets/pentech/images/common/logo_color.webp" alt="(주)펜테크" class="ft-logo">
+    <dl>
+      <dt>상호 · 대표이사</dt><dd>(주)펜테크 · 김진수</dd>
+      <dt>본사 &amp; 기업부설연구소</dt><dd>인천광역시 서해구 보도진로73번길 10</dd>
+      <dt>제2공장</dt><dd>인천광역시 서해구 백범로810번길 27-1</dd>
+      <dt>고객문의</dt><dd>1599-7041</dd>
+    </dl>
+    <p class="sns"><a href="https://www.youtube.com/@roofmanTV" target="_blank" rel="noopener">유튜브 옥상남TV</a><a href="https://blog.naver.com/p5727804" target="_blank" rel="noopener">네이버 블로그</a></p>
+    <p class="copy">Copyright 펜테크. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- 화면에 항상 떠 있는 문의 버튼 (PC) / 하단 고정 바 (모바일) -->
+<a href="contact.html" class="float-btn">문의하기</a>
+<div class="mbar">
+  <span class="mbar-tel">☎ 1599-7041</span>
+  <a href="contact.html" class="btn point">문의하기</a>
+</div>
+
+<script src="js/common.js?v=20261221g"></script>
+</body>
+</html>

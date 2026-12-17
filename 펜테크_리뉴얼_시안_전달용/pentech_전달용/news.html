@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>언론보도 | 펜테크 (리뉴얼 시안)</title>
+<link rel="stylesheet" href="assets/fonts/pretendard/pretendard.css">
+<link rel="stylesheet" href="css/style.css?v=20261221g">
+</head>
+<body class="sub">
+
+<a class="skip" href="#main">본문 바로가기</a>
+
+<!-- ===== 헤더: 메뉴를 햄버거 안에 숨기지 않고 바로 보이게 + 문의 버튼 고정 ===== -->
+<header class="hd" id="hd">
+  <div class="in hd-in">
+    <a href="index.html" class="logo"><img src="assets/pentech/images/common/logo_color.webp" alt="(주)펜테크 Paint Technology"></a>
+    <nav class="gnb" id="gnb" aria-label="주 메뉴">
+      <a href="aireka.html">에어레카<span class="new">NEW</span></a>
+      <a href="tech.html">기술공법</a>
+      <a href="cases.html">시공사례</a>
+      <a href="about.html" aria-current="page">회사소개</a>
+      <a href="contact.html">고객지원</a>
+    </nav>
+    <div class="hd-r">
+      <button class="burger" id="burger" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mega"><span></span></button>
+    </div>
+  </div>
+
+  <!-- 메가 메뉴: 메뉴마다 "이럴 때 누르세요" 한 줄 설명 + 하위 메뉴
+       (제품명보다 고객의 상황을 먼저 보여줘서 50대 고객도 바로 이해하도록) -->
+  <div class="mega" id="mega">
+    <div class="in mega-in">
+      <div class="col">
+        <p class="lead">드론·AI 외벽 점검이 궁금하다면</p>
+        <a href="aireka.html">에어레카 <small>드론·AI 균열 진단</small></a>
+        <a href="contact.html">외벽 점검 문의</a>
+      </div>
+      <div class="col">
+        <p class="lead">우리 건물 어디가 문제인지 고르고</p>
+        <a href="roofguard.html">옥상 · 지붕 방수 <small>루프가드</small></a>
+        <a href="wallterguard.html">외벽 보수 · 방수 <small>월터가드</small></a>
+        <a href="penterguard.html">지하주차장 바닥 <small>펜터가드</small></a>
+        <a href="roadguard.html">미끄럼 방지 <small>로드가드</small></a>
+        <a href="polyurea.html">친환경 방수재 <small>폴리우레아</small></a>
+      </div>
+      <div class="col">
+        <p class="lead">고치기 전과 후를 직접 보고</p>
+        <a href="cases.html?cat=roof" data-cat="roof">지붕 시공사례</a>
+        <a href="cases.html?cat=wall" data-cat="wall">외벽 시공사례</a>
+        <a href="cases.html?cat=floor" data-cat="floor">바닥 시공사례</a>
+        <a href="cases.html">유튜브 영상</a>
+      </div>
+      <div class="col">
+        <p class="lead">믿을 수 있는 회사인지 보고</p>
+        <a href="about.html">회사소개</a>
+        <a href="about.html#proof">특허증 · 인증서</a>
+        <a href="history.html">연혁</a>
+        <a href="news.html" aria-current="page">언론보도</a>
+      </div>
+      <div class="col">
+        <p class="lead">궁금한 건 바로 물어보세요</p>
+        <a href="contact.html">상담 · 견적 문의</a>
+        <a href="contact.html#partner">협약 시공사 모집</a>
+        <a href="faq.html">자주 묻는 질문</a>
+        <a href="catalog.html">제품 카탈로그</a>
+        <a href="download.html">자료실 <small>시방서 PDF</small></a>
+        <span class="tel-line">전화 상담 <b>1599-7041</b></span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<section class="sub-hero">
+  <div class="in">
+    <nav class="crumb" aria-label="현재 위치"><a href="index.html">홈</a><span aria-hidden="true">›</span><a href="about.html">회사소개</a><span aria-hidden="true">›</span><span>언론보도</span></nav>
+    <h1>언론이 전한 펜테크</h1>
+    <p>신문·방송에 소개된 펜테크 기사 35건입니다. 누르면 기사 원문이 새 창으로 열립니다.</p>
+  </div>
+</section>
+<section class="news pt">
+  <div class="in">
+    <div class="ptabs" role="group" aria-label="기사 고르기">
+      <button type="button" data-k="all" aria-pressed="true">전체 <span>35</span></button>
+      <button type="button" data-k="air" aria-pressed="false">에어레카 · AI <span>23</span></button>
+      <button type="button" data-k="etc" aria-pressed="false">수상 · 협약 · 기타 <span>12</span></button>
+    </div>
+    <ul class="news-grid" id="newsList">
+      <li data-k="air"><a href="https://www.aptn.co.kr/news/articleView.html?idxno=113416" target="_blank" rel="noopener">
+        <span class="ph"><img src="assets/pentech/upload/board/1796624508_L46AqH_0.jpg" alt="" loading="lazy"></span>
+        <span class="meta"><b>아파트관리신문</b>2026.12.02</span>
+        <span class="t">AI·드론 외벽 진단 기술 무료로 체험한다</span>
+        <span class="go">기사 원문 보기 ↗</span>
+      </a></li>
+<li data-k="air"><a href="https://v.daum.net/v/20261202170933896" target="_blank" rel="noopener">
+        <span class="ph"><img src="assets/pentech/upload/board/1796624507_Lz6Cd3_0.jpg" alt="" loading="lazy"></span>
+        <span class="meta"><b>머니투데이</b>2026.12.02</span>
+        <span class="t">펜테크·넥스비전랩, 건물 외벽 유지관리 플랫폼 &#x27;에어레카&#x27; 특허 3건 확보</span>
+        <span class="go">기사 원문 보기 ↗</span>
+      </a></li>
+<li data-k="air"><a href="https://www.hapt.co.kr/news/articleView.html?idxno=170086" target="_blank" rel="noopener">
+        <span class="ph"><img src="assets/pentech/upload/board/1796624507_LiduAy_0.jpg" alt="" loading="lazy"></span>
+        <span class="meta"><b>한국아파트신문</b>2026.11.25</span>
+        <span class="t">펜테크, AI 외벽 유지관리 플랫폼 에어레카 3.0 출범</span>
+        <span class="go">기사 원문 보기 ↗</span>
+      </a></li>
+<li data-k="air"><a href="https://www.aptn.co.kr/news/articleView.html?idxno=113356" target="_blank" rel="noopener">
+        <span class="ph"><img src="assets/pentech/upload/board/1796624506_gNtTVe_0.jpg" alt="" loading="lazy"></span>
+        <span class="meta"><b>아파트관리신문</b>2026.11.24</span>
+        <span class="t">아파트 외벽 공사는 AI로 빠르고 정확하게, 에어레카 공식 출범</span>
+        <span class="go">기사 원문 보기 ↗</span>
+      </a></li>
+<li data-k="air"><a href="https://v.daum.net/v/20261123171322809" target="_blank" rel="noopener">
+        <span class="ph"><img src="assets/pentech/upload/board/1796624505_58Vy8K_0.jpg" alt="" loading="lazy"></span>
+        <span class="meta"><b>머니투데이</b>2026.11.23</span>
+        <span class="t">펜테크, AI 건축물 유지관리 플랫폼 &#x27;에어레카 3.0&#x27; 출범</span>
+        <span class="go">기사 원문 보기 ↗</span>
+      </a></li>
+<li data-k="etc"><a href="https://www.hapt.co.kr/news/articleView.html?idxno=169874" target="_blank" rel="noopener">
+        <span class="ph"><img src="assets/pentech/upload/board/1796624505_nFjIEV_0.jpg" alt="" loading="lazy"></span>
+        <span class="meta"><b>한국아파트신문</b>2026.11.03</span>
+        <span class="t">펜테크, 킨텍스･코엑스 전시회 동시 참가</span>
+        <span class="go">기사 원문 보기 ↗</span>
+      </a></li>
+<li data-k="etc"><a href="https://pentech.kr/kor/news/detail.html?id=407" target="_blank" rel="noopener">
+        <span class="ph"><img src="assets/pentech/upload/board/1793590598_tEWqVp_0.jpeg" alt="" loading="lazy"></span>
+        <span class="meta"><b>아파트관리신문</b>2026.10.28</span>
+        <span class="t">공사 견적 비교부터 에너지 분석까지…공동주택관리산업전서 눈길</span>
+        <span class="go">기사 보기 ↗</span>
+      </a></li>
+<li data-k="air"><a href="https://pentech.kr/kor/news/detail.html?id=405" target="_blank" rel="noopener">
+        <span class="ph"><img src="assets/pentech/upload/board/1793590381_QDn6xV_0.jpeg" alt="" loading="lazy"></span>
+        <span class="meta"><b>아파트관리신문</b>2026.10.28</span>
+        <span class="t">펜테크, 드론·AI 활용한 아파트 외벽 진단 기술 선보여</span>
+        <span class="go">기사 보기 ↗</span>
+      </a></li>
+<li data-k="air"><a href="https://pentech.kr/kor/news/detail.html?id=404" target="_blank" rel="noopener">
+        <span class="ph"><img src="assets/pentech/upload/board/1793590279_QgH8R3_0.jpeg" alt="" loading="lazy"></span>
+        <span class="meta"><b>머니투데이</b>2026.10.27</span>
+        <span class="t">펜테크, 킨텍스·코엑스 동시 참가… AI 외벽진단·방수 기술로 시장 공략</span>
+        <span class="go">기사 보기 ↗</span>
+      </a></li>
+<li data-k="air"><a href="https://www.pckworld.com/article.php?aid=11251990027" target="_blank" rel="noopener">
+        <span class="ph"><img src="assets/pentech/upload/board/1796624504_q2nXtV_0.jpg" alt="" loading="lazy"></span>
+        <span class="meta"><b>한국기독공보</b>2026.10.19</span>
+        <span class="t">김진수 대표이사 &#x27;에어레카&#x27; 출범</span>
+        <span class="go">기사 원문 보기 ↗</span>
+      </a></li>
+<li data-k="etc"><a href="https://pentech.kr/kor/news/detail.html?id=406" target="_blank" rel="noopener">
+        <span class="ph"><img src="assets/pentech/upload/board/1793590461_j9hHcP_0.jpg" alt="" loading="lazy"></span>
+        <span class="meta"><b>아파트관리신문</b>2026.10.06</span>
+        <span class="t">펜테크, 2026 대한민국 산업대상 수상</span>
+        <span class="go">기사 보기 ↗</span>
+      </a></li>
+<li data-k="air"><a href="https://pentech.kr/kor/news/detail.html?id=414" target="_blank" rel="noopener">
+        <span class="ph"><img src="assets/pentech/upload/board/1793591940_GEdCQI_0.jpg" alt="" loading="lazy"></span>
+        <span class="meta"><b>머니투데이</b>2026.09.15</span>
+        <span class="t">&#x27;2026 대한민국 AI 산업 대상&#x27; 수상</span>
+        <span class="go">기사 보기 ↗</span>
+      </a></li>
+<li data-k="air"><a href="https://www.hapt.co.kr/news/articleView.html?idxno=169405" target="_blank" rel="noopener">
+        <span class="ph"><img src="assets/pentech/upload/board/1796624502_jd4wU4_0.png" alt="" loading="lazy"></span>
+        <span class="meta"><b>한국아파트신문</b>2026.09.02</span>
+        <span class="t">&quot;AI로 공동주택 유지관리 서비스 확대･관리 선진화 이끈다&quot;</span>
+        <span class="go">기사 원문 보기 ↗</span>
+      </a></li>
+<li data-k="air"><a href="https://www.aptn.co.kr/news/articleView.html?idxno=112723" target="_blank" rel="noopener">
+        <span class="ph"><img src="assets/pentech/upload/board/1796624502_mVnE5W_0.jpg" alt="" loading="lazy"></span>
+        <span class="meta"><b>아파트관리신문</b>2026.08.26</span>
+        <span class="t">AI드론이 균열 잡아낸다… 에어레카 첫 실증</span>
+        <span class="go">기사 원문 보기 ↗</span>
+      </a></li>
+<li data-k="etc"><a href="https://pentech.kr/kor/news/detail.html?id=408" target="_blank" rel="noopener">
+        <span class="ph"><img src="assets/pentech/upload/board/1793590728_9GMOgr_0.png" alt="" loading="lazy"></span>
+        <span class="meta"><b>아파트관리신문</b>2026.08.24</span>
+        <span class="t">펜테크·한국주택관리협회, 관리 선진화·산업화 MOU 체결</span>
+        <span class="go">기사 보기 ↗</span>
+      </a></li>
+<li data-k="etc"><a href="https://pentech.kr/kor/news/detail.html?id=409" target="_blank" rel="noopener">
+        <span class="ph"><img src="assets/pentech/upload/board/1793590867_uGP8Vc_0.jpg" alt="" loading="lazy"></span>
+        <span class="meta"><b>국토일보</b>2026.08.21</span>
+        <span class="t">한국주택관리협회·㈜펜테크, 공동주택·집합건물 관리산업 선진화 ‘맞손’</span>
+        <span class="go">기사 보기 ↗</span>
+      </a></li>
+<li data-k="air"><a href="https://www.aptn.co.kr/news/articleView.html?idxno=112665" target="_blank" rel="noopener">
+        <span class="ph"><img src="assets/pentech/upload/board/1796624501_BzP7JF_0.jpg" alt="" loading="lazy"></span>
+        <span class="meta"><b>아파트관리신문</b>2026.08.18</span>
+        <span class="t">눈으로 못 찾는 균열, 드론·AI가 잡는다</span>
+        <span class="go">기사 원문 보기 ↗</span>
+      </a></li>
+<li data-k="etc"><a href="https://pentech.kr/kor/news/detail.html?id=410" target="_blank" rel="noopener">
+        <span class="ph"><img src="assets/pentech/upload/board/1793590945_VzVD7L_0.jpg" alt="" loading="lazy"></span>
+        <span class="meta"><b>한국아파트신문</b>2026.08.18</span>
+        <span class="t">펜테크, 코엑스 코리아빌드위크 전시회 참가</span>
+        <span class="go">기사 보기 ↗</span>
+      </a></li>
+<li data-k="air"><a href="https://pentech.kr/kor/news/detail.html?id=411" target="_blank" rel="noopener">
+        <span class="ph"><img src="assets/pentech/upload/board/1793591211_aH456I_0.jpg" alt="" loading="lazy"></span>
+        <span class="meta"><b>머니투데이</b>2026.08.11</span>
+        <span class="t">펜테크, 코리아빌드위크 참가…&quot;데이터 기반 건물 유지관리 플랫폼 및 AI 서비스로 &#x27;도약&#x27;&quot;</span>
+        <span class="go">기사 보기 ↗</span>
+      </a></li>
+<li data-k="air"><a href="https://www.hapt.co.kr/news/articleView.html?idxno=169176" target="_blank" rel="noopener">
+        <span class="ph"><img src="assets/pentech/upload/board/1796624501_W5aW3r_0.jpg" alt="" loading="lazy"></span>
+        <span class="meta"><b>한국아파트신문</b>2026.08.05</span>
+        <span class="t">AI가 아파트 외벽 균열 읽는다…&#x27;에어레카&#x27; 특허</span>
+        <span class="go">기사 원문 보기 ↗</span>
+      </a></li>
+<li data-k="air"><a href="https://pentech.kr/kor/news/detail.html?id=412" target="_blank" rel="noopener">
+        <span class="ph"><img src="assets/pentech/upload/board/1793591464_CVy1sT_0.png" alt="" loading="lazy"></span>
+        <span class="meta"><b>머니투데이</b>2026.07.23</span>
+        <span class="t">펜테크, AI 기반 외벽 진단 플랫폼 &#x27;에어레카&#x27; 핵심 특허 등록</span>
+        <span class="go">기사 보기 ↗</span>
+      </a></li>
+<li data-k="air"><a href="https://www.pckworld.com/article.php?aid=11160637787" target="_blank" rel="noopener">
+        <span class="ph"><img src="assets/pentech/upload/board/1796624500_CllB2r_0.jpg" alt="" loading="lazy"></span>
+        <span class="meta"><b>한국기독공보</b>2026.07.22</span>
+        <span class="t">AI 기술로 교회 건축물 안전 지킨다</span>
+        <span class="go">기사 원문 보기 ↗</span>
+      </a></li>
+<li data-k="air"><a href="https://pentech.kr/kor/news/detail.html?id=413" target="_blank" rel="noopener">
+        <span class="ph"><img src="assets/pentech/upload/board/1793591698_E068Bc_0.jpg" alt="" loading="lazy"></span>
+        <span class="meta"><b>아파트관리신문</b>2026.07.16</span>
+        <span class="t">공동주택도 드론이 대세... 펜테크 에어레카 핵심 특허 등록</span>
+        <span class="go">기사 보기 ↗</span>
+      </a></li>
+<li data-k="air"><a href="https://www.aptn.co.kr/news/articleView.html?idxno=111769" target="_blank" rel="noopener">
+        <span class="ph"><img src="assets/pentech/upload/board/1796624499_TZa6oE_0.jpg" alt="" loading="lazy"></span>
+        <span class="meta"><b>아파트관리신문</b>2026.04.23</span>
+        <span class="t">펜테크, &#x27;에어레카(AIREKA)&#x27;로 외벽 관리의 새로운 기준 제시</span>
+        <span class="go">기사 원문 보기 ↗</span>
+      </a></li>
+<li data-k="air"><a href="https://www.hapt.co.kr/news/articleView.html?idxno=168247" target="_blank" rel="noopener">
+        <span class="ph"><img src="assets/pentech/upload/board/1796624499_PfwKGx_0.jpg" alt="" loading="lazy"></span>
+        <span class="meta"><b>한국아파트신문</b>2026.04.21</span>
+        <span class="t">펜테크, 부산 벡스코 박람회서 &#x27;에어레카(AIREKA)&#x27; 공개</span>
+        <span class="go">기사 원문 보기 ↗</span>
+      </a></li>
+<li data-k="etc"><a href="https://pentech.kr/kor/news/detail.html?id=28" target="_blank" rel="noopener">
+        <span class="ph"><img src="assets/pentech/upload/board/1769333495_IWV4U1_0.webp" alt="" loading="lazy"></span>
+        <span class="meta"><b>디스커버리뉴스</b>2026.01.25</span>
+        <span class="t">인천 5개 기업, 취약계층 집수리 자원봉사에 후원금 전달</span>
+        <span class="go">기사 보기 ↗</span>
+      </a></li>
+<li data-k="etc"><a href="https://pentech.kr/kor/news/detail.html?id=27" target="_blank" rel="noopener">
+        <span class="ph"><img src="assets/pentech/upload/board/1769333482_NpTD6u_0.webp" alt="" loading="lazy"></span>
+        <span class="meta"><b>아유경제</b>2026.01.25</span>
+        <span class="t">인천시, ‘자원봉사자 재능 나눔 집 가꾸기’ 성과보고 및 간담회 개최</span>
+        <span class="go">기사 보기 ↗</span>
+      </a></li>
+<li data-k="etc"><a href="https://pentech.kr/kor/news/detail.html?id=26" target="_blank" rel="noopener">
+        <span class="ph"><img src="assets/pentech/upload/board/1769333446_bvBEZM_0.webp" alt="" loading="lazy"></span>
+        <span class="meta"><b>한국아파트신문</b>2026.01.25</span>
+        <span class="t">펜테크 “융복합형 차열방수페인트 특허 취득”</span>
+        <span class="go">기사 보기 ↗</span>
+      </a></li>
+<li data-k="air"><a href="https://pentech.kr/kor/news/detail.html?id=25" target="_blank" rel="noopener">
+        <span class="ph"><img src="assets/pentech/upload/board/1769333421_RYmY8B_0.webp" alt="" loading="lazy"></span>
+        <span class="meta"><b>보도자료</b>2026.01.25</span>
+        <span class="t">AI로 아파트 외벽 누수·균열 즉시 진단… 펜테크, ‘AIREKA’ 공식 출시</span>
+        <span class="go">기사 보기 ↗</span>
+      </a></li>
+<li data-k="etc"><a href="https://mbn.co.kr/pages/news/newsView.php?news_seq_no=5161320&amp;rel=reldaum" target="_blank" rel="noopener">
+        <span class="ph"><img src="assets/pentech/upload/board/1796624498_oBp8ZP_0.jpg" alt="" loading="lazy"></span>
+        <span class="meta"><b>MBN</b>2025.12.11</span>
+        <span class="t">펜테크, 22회 신성장 경영대상 매경미디어그룹 회장상 수상</span>
+        <span class="go">기사 원문 보기 ↗</span>
+      </a></li>
+<li data-k="air"><a href="https://www.hapt.co.kr/news/articleView.html?idxno=167103" target="_blank" rel="noopener">
+        <span class="ph"><img src="assets/pentech/upload/board/1796624497_lmAtUl_0.jpg" alt="" loading="lazy"></span>
+        <span class="meta"><b>한국아파트신문</b>2025.12.10</span>
+        <span class="t">펜테크, 외벽 균열 진단 솔루션 &#x27;에어레카&#x27; 공개</span>
+        <span class="go">기사 원문 보기 ↗</span>
+      </a></li>
+<li data-k="air"><a href="https://www.aptn.co.kr/news/articleView.html?idxno=110685" target="_blank" rel="noopener">
+        <span class="ph"><img src="assets/pentech/upload/board/1796624497_RecpCJ_0.jpg" alt="" loading="lazy"></span>
+        <span class="meta"><b>아파트관리신문</b>2025.12.03</span>
+        <span class="t">아파트 외벽 진단 기술 혁신 ... 펜테크 &#x27;에어레카&#x27; 공개</span>
+        <span class="go">기사 원문 보기 ↗</span>
+      </a></li>
+<li data-k="air"><a href="https://mbn.co.kr/pages/news/newsView.php?news_seq_no=5159022&amp;rel=reldaum" target="_blank" rel="noopener">
+        <span class="ph"><img src="assets/pentech/upload/board/1796624496_0eID3f_0.jpg" alt="" loading="lazy"></span>
+        <span class="meta"><b>MBN</b>2025.12.02</span>
+        <span class="t">펜테크, AI 외벽 균열 진단 시스템 &#x27;에어레카&#x27; 선봬</span>
+        <span class="go">기사 원문 보기 ↗</span>
+      </a></li>
+<li data-k="etc"><a href="https://www.hapt.co.kr/news/articleView.html?idxno=166779" target="_blank" rel="noopener">
+        <span class="ph"><img src="assets/pentech/upload/board/1796624495_8GBMsQ_0.jpg" alt="" loading="lazy"></span>
+        <span class="meta"><b>한국아파트신문</b>2025.11.10</span>
+        <span class="t">펜테크 &quot;지하주차장 바닥재 &#x27;펜터가드&#x27; 핵심기술 특허 획득&quot;</span>
+        <span class="go">기사 원문 보기 ↗</span>
+      </a></li>
+<li data-k="etc"><a href="https://www.aptn.co.kr/news/articleView.html?idxno=110194" target="_blank" rel="noopener">
+        <span class="ph"><img src="assets/pentech/upload/board/1796624492_4cUEMB_0.jpg" alt="" loading="lazy"></span>
+        <span class="meta"><b>아파트관리신문</b>2025.09.25</span>
+        <span class="t">펜테크, 베트남 업체와 MOU…동남아 진출 신호탄</span>
+        <span class="go">기사 원문 보기 ↗</span>
+      </a></li>
+    </ul>
+  </div>
+</section>
+<script>
+  // 탭: 에어레카 기사만 / 나머지만 보기
+  document.querySelectorAll('.news .ptabs button').forEach((b) => b.addEventListener('click', () => {
+    document.querySelectorAll('.news .ptabs button').forEach((x) => x.setAttribute('aria-pressed', x === b));
+    document.querySelectorAll('#newsList > li').forEach((li) => { li.hidden = b.dataset.k !== 'all' && li.dataset.k !== b.dataset.k; });
+  }));
+</script>
+<section class="page-cta">
+  <div class="in">
+    <div class="sub-cta">
+      <div><b>어디가 문제인지만 알려주세요</b><span>담당자가 직접 연락드려 맞는 해결 방법과 견적을 안내합니다. 전화 1599-7041</span></div>
+      <a href="contact.html" class="btn point">상담 · 견적 문의하기 →</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="ft">
+  <div class="in">
+    <img src="assets/pentech/images/common/logo_color.webp" alt="(주)펜테크" class="ft-logo">
+    <dl>
+      <dt>상호 · 대표이사</dt><dd>(주)펜테크 · 김진수</dd>
+      <dt>본사 &amp; 기업부설연구소</dt><dd>인천광역시 서해구 보도진로73번길 10</dd>
+      <dt>제2공장</dt><dd>인천광역시 서해구 백범로810번길 27-1</dd>
+      <dt>고객문의</dt><dd>1599-7041</dd>
+    </dl>
+    <p class="sns"><a href="https://www.youtube.com/@roofmanTV" target="_blank" rel="noopener">유튜브 옥상남TV</a><a href="https://blog.naver.com/p5727804" target="_blank" rel="noopener">네이버 블로그</a></p>
+    <p class="copy">Copyright 펜테크. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- 화면에 항상 떠 있는 문의 버튼 (PC) / 하단 고정 바 (모바일) -->
+<a href="contact.html" class="float-btn">문의하기</a>
+<div class="mbar">
+  <span class="mbar-tel">☎ 1599-7041</span>
+  <a href="contact.html" class="btn point">문의하기</a>
+</div>
+
+<script src="js/common.js?v=20261221g"></script>
+<script src="js/main.js?v=20261221g"></script>
+</body>
+</html>

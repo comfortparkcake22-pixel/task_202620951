@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>상담 · 견적 문의 | 펜테크 (리뉴얼 시안)</title>
+<link rel="stylesheet" href="assets/fonts/pretendard/pretendard.css">
+<link rel="stylesheet" href="css/style.css?v=20261221g">
+</head>
+<body class="sub">
+
+<a class="skip" href="#main">본문 바로가기</a>
+
+<!-- ===== 헤더: 메뉴를 햄버거 안에 숨기지 않고 바로 보이게 + 문의 버튼 고정 ===== -->
+<header class="hd" id="hd">
+  <div class="in hd-in">
+    <a href="index.html" class="logo"><img src="assets/pentech/images/common/logo_color.webp" alt="(주)펜테크 Paint Technology"></a>
+    <nav class="gnb" id="gnb" aria-label="주 메뉴">
+      <a href="aireka.html">에어레카<span class="new">NEW</span></a>
+      <a href="tech.html">기술공법</a>
+      <a href="cases.html">시공사례</a>
+      <a href="about.html">회사소개</a>
+      <a href="contact.html" aria-current="page">고객지원</a>
+    </nav>
+    <div class="hd-r">
+      <button class="burger" id="burger" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mega"><span></span></button>
+    </div>
+  </div>
+
+  <!-- 메가 메뉴: 메뉴마다 "이럴 때 누르세요" 한 줄 설명 + 하위 메뉴
+       (제품명보다 고객의 상황을 먼저 보여줘서 50대 고객도 바로 이해하도록) -->
+  <div class="mega" id="mega">
+    <div class="in mega-in">
+      <div class="col">
+        <p class="lead">드론·AI 외벽 점검이 궁금하다면</p>
+        <a href="aireka.html">에어레카 <small>드론·AI 균열 진단</small></a>
+        <a href="contact.html">외벽 점검 문의</a>
+      </div>
+      <div class="col">
+        <p class="lead">우리 건물 어디가 문제인지 고르고</p>
+        <a href="roofguard.html">옥상 · 지붕 방수 <small>루프가드</small></a>
+        <a href="wallterguard.html">외벽 보수 · 방수 <small>월터가드</small></a>
+        <a href="penterguard.html">지하주차장 바닥 <small>펜터가드</small></a>
+        <a href="roadguard.html">미끄럼 방지 <small>로드가드</small></a>
+        <a href="polyurea.html">친환경 방수재 <small>폴리우레아</small></a>
+      </div>
+      <div class="col">
+        <p class="lead">고치기 전과 후를 직접 보고</p>
+        <a href="cases.html?cat=roof" data-cat="roof">지붕 시공사례</a>
+        <a href="cases.html?cat=wall" data-cat="wall">외벽 시공사례</a>
+        <a href="cases.html?cat=floor" data-cat="floor">바닥 시공사례</a>
+        <a href="cases.html">유튜브 영상</a>
+      </div>
+      <div class="col">
+        <p class="lead">믿을 수 있는 회사인지 보고</p>
+        <a href="about.html">회사소개</a>
+        <a href="about.html#proof">특허증 · 인증서</a>
+        <a href="history.html">연혁</a>
+        <a href="news.html">언론보도</a>
+      </div>
+      <div class="col">
+        <p class="lead">궁금한 건 바로 물어보세요</p>
+        <a href="contact.html">상담 · 견적 문의</a>
+        <a href="contact.html#partner">협약 시공사 모집</a>
+        <a href="faq.html">자주 묻는 질문</a>
+        <a href="catalog.html">제품 카탈로그</a>
+        <a href="download.html">자료실 <small>시방서 PDF</small></a>
+        <span class="tel-line">전화 상담 <b>1599-7041</b></span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ===== 페이지 머리: 위치 + 제목 + 한 줄 설명 ===== -->
+<section class="sub-hero">
+  <div class="in">
+    <nav class="crumb" aria-label="현재 위치"><a href="index.html">홈</a><span aria-hidden="true">›</span><span>고객지원</span><span aria-hidden="true">›</span><span>상담 · 견적 문의</span></nav>
+    <h1>상담 · 견적 문의</h1>
+    <p>어디가 문제인지만 알려주시면 담당자가 직접 연락드립니다. 급하시면 전화 1599-7041로 연락 주세요.</p>
+  </div>
+</section>
+
+<!-- ===== s06 문의: 필수 항목을 줄인 폼 ===== -->
+<section class="s06 pt" id="contact">
+  <div class="in s06-in">
+    <div class="s06-l">
+      <p class="lab">상담 · 견적 문의</p>
+      <h2 class="tit">어디가 문제인지만<br>알려주세요</h2>
+      <p class="desc">담당자가 직접 연락드려 맞는 해결 방법과 견적을 안내합니다. 관리사무소·입주자대표회의 보고용 자료가 필요하시면 함께 말씀해 주세요.</p>
+      <p class="tel">전화 상담 <b>1599-7041</b></p>
+    </div>
+    <form class="form" id="form" novalidate>
+      <fieldset class="chips">
+        <legend>문의 종류</legend>
+        <label><input type="radio" name="type" value="시공 상담·견적" checked><span>시공 상담·견적</span></label>
+        <label><input type="radio" name="type" value="협약사 가입"><span>협약사 가입</span></label>
+      </fieldset>
+      <fieldset class="chips" id="partField">
+        <legend>시공 부위 <i>*</i></legend>
+        <label><input type="radio" name="part" value="지붕" required><span>지붕</span></label>
+        <label><input type="radio" name="part" value="외벽"><span>외벽</span></label>
+        <label><input type="radio" name="part" value="바닥"><span>바닥</span></label>
+        <label><input type="radio" name="part" value="기타"><span>기타</span></label>
+      </fieldset>
+      <div class="two">
+        <label>이름 <i>*</i><input id="f-name" name="name" required autocomplete="name"></label>
+        <label>연락처 <i>*</i><input id="f-tel" name="tel" type="tel" required autocomplete="tel" placeholder="010-0000-0000"></label>
+      </div>
+      <div class="two">
+        <label>건물·단지명 또는 회사명 <small>(선택)</small><input id="f-co" name="company" autocomplete="organization" placeholder="예) ○○아파트 관리사무소"></label>
+        <label>이메일 <small>(선택)</small><input id="f-mail" name="email" type="email" autocomplete="email"></label>
+      </div>
+      <label>문의내용 <i>*</i><textarea id="f-msg" name="msg" rows="4" required placeholder="예) 아파트 옥상 누수가 있어요. 견적 받고 싶습니다."></textarea></label>
+      <div class="privacy-box" aria-label="개인정보 수집·이용 안내">
+        <dl>
+          <dt>수집 항목</dt><dd>이름, 연락처, 문의 내용 (선택: 건물·단지명 또는 회사명, 이메일)</dd>
+          <dt>이용 목적</dt><dd>시공 문의 상담 및 견적 회신</dd>
+          <dt>보유 기간</dt><dd>상담 완료 후 지체 없이 파기 (관계 법령에 보관 의무가 있으면 그 기간 동안 보관)</dd>
+        </dl>
+        <p>개인정보 수집에 동의하지 않을 수 있습니다. 다만 동의하지 않으면 온라인 문의를 접수할 수 없으며, 전화(1599-7041)로 문의하실 수 있습니다.</p>
+      </div>
+      <label class="agree"><input type="checkbox" id="f-agree" required> 위 내용을 확인했으며 개인정보 수집·이용에 동의합니다. <i>(필수)</i></label>
+      <button class="btn point full" type="submit">문의하기</button>
+      <p class="msg" id="formMsg" role="status"></p>
+    </form>
+  </div>
+</section>
+<!-- ===== 협약사 모집 (사이트 목적 2순위) ===== -->
+<section class="partner" id="partner" aria-labelledby="partnerTit">
+  <div class="in">
+    <div class="partner-box">
+      <div>
+        <p class="lab">협약 시공사 모집</p>
+        <h2 class="tit" id="partnerTit">펜테크 공법으로<br>함께 시공할 업체를 찾습니다</h2>
+        <p class="desc">지금 전국 12개 지역, 92곳의 협약 시공사가 펜테크 공법으로 시공하고 있습니다.</p>
+      </div>
+      <a href="#contact" class="btn point" data-type="협약사 가입">협약사 가입 문의 →</a>
+    </div>
+  </div>
+</section>
+<!-- ===== s05 E-카달로그 / FAQ: 기존 유지 ===== -->
+<section class="s05" id="support">
+  <div class="in s05-in">
+    <a href="catalog.html" class="card">
+      <b>제품 카탈로그</b>
+      <span>에어레카와 공법 5가지를 한 페이지에서 비교하고, 인쇄·PDF로 저장할 수 있습니다.</span>
+    </a>
+    <a href="download.html" class="card">
+      <b>자료실</b>
+      <span>루프가드 시방서(시공 기준서)를 PDF로 받아보실 수 있습니다.</span>
+    </a>
+    <a href="faq.html" class="card">
+      <b>자주 묻는 질문</b>
+      <span>"경사지붕도 되나요?" "겨울에도 시공되나요?" 자주 받는 질문 34개에 미리 답해두었습니다.</span>
+    </a>
+  </div>
+</section>
+
+</main>
+
+<footer class="ft">
+  <div class="in">
+    <img src="assets/pentech/images/common/logo_color.webp" alt="(주)펜테크" class="ft-logo">
+    <dl>
+      <dt>상호 · 대표이사</dt><dd>(주)펜테크 · 김진수</dd>
+      <dt>본사 &amp; 기업부설연구소</dt><dd>인천광역시 서해구 보도진로73번길 10</dd>
+      <dt>제2공장</dt><dd>인천광역시 서해구 백범로810번길 27-1</dd>
+      <dt>고객문의</dt><dd>1599-7041</dd>
+    </dl>
+    <p class="sns"><a href="https://www.youtube.com/@roofmanTV" target="_blank" rel="noopener">유튜브 옥상남TV</a><a href="https://blog.naver.com/p5727804" target="_blank" rel="noopener">네이버 블로그</a></p>
+    <p class="copy">Copyright 펜테크. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- 화면에 항상 떠 있는 문의 버튼 (PC) / 하단 고정 바 (모바일) -->
+<a href="#contact" class="float-btn">문의하기</a>
+<div class="mbar">
+  <span class="mbar-tel">☎ 1599-7041</span>
+  <a href="#contact" class="btn point">문의하기</a>
+</div>
+
+<script src="js/common.js?v=20261221g"></script>
+<script src="js/main.js?v=20261221g"></script>
+</body>
+</html>

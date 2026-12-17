@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>회사소개 | 펜테크 (리뉴얼 시안)</title>
+<link rel="stylesheet" href="assets/fonts/pretendard/pretendard.css">
+<link rel="stylesheet" href="css/style.css?v=20261221g">
+</head>
+<body class="sub">
+
+<a class="skip" href="#main">본문 바로가기</a>
+
+<!-- ===== 헤더: 메뉴를 햄버거 안에 숨기지 않고 바로 보이게 + 문의 버튼 고정 ===== -->
+<header class="hd" id="hd">
+  <div class="in hd-in">
+    <a href="index.html" class="logo"><img src="assets/pentech/images/common/logo_color.webp" alt="(주)펜테크 Paint Technology"></a>
+    <nav class="gnb" id="gnb" aria-label="주 메뉴">
+      <a href="aireka.html">에어레카<span class="new">NEW</span></a>
+      <a href="tech.html">기술공법</a>
+      <a href="cases.html">시공사례</a>
+      <a href="about.html" aria-current="page">회사소개</a>
+      <a href="contact.html">고객지원</a>
+    </nav>
+    <div class="hd-r">
+      <button class="burger" id="burger" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mega"><span></span></button>
+    </div>
+  </div>
+
+  <!-- 메가 메뉴: 메뉴마다 "이럴 때 누르세요" 한 줄 설명 + 하위 메뉴
+       (제품명보다 고객의 상황을 먼저 보여줘서 50대 고객도 바로 이해하도록) -->
+  <div class="mega" id="mega">
+    <div class="in mega-in">
+      <div class="col">
+        <p class="lead">드론·AI 외벽 점검이 궁금하다면</p>
+        <a href="aireka.html">에어레카 <small>드론·AI 균열 진단</small></a>
+        <a href="contact.html">외벽 점검 문의</a>
+      </div>
+      <div class="col">
+        <p class="lead">우리 건물 어디가 문제인지 고르고</p>
+        <a href="roofguard.html">옥상 · 지붕 방수 <small>루프가드</small></a>
+        <a href="wallterguard.html">외벽 보수 · 방수 <small>월터가드</small></a>
+        <a href="penterguard.html">지하주차장 바닥 <small>펜터가드</small></a>
+        <a href="roadguard.html">미끄럼 방지 <small>로드가드</small></a>
+        <a href="polyurea.html">친환경 방수재 <small>폴리우레아</small></a>
+      </div>
+      <div class="col">
+        <p class="lead">고치기 전과 후를 직접 보고</p>
+        <a href="cases.html?cat=roof" data-cat="roof">지붕 시공사례</a>
+        <a href="cases.html?cat=wall" data-cat="wall">외벽 시공사례</a>
+        <a href="cases.html?cat=floor" data-cat="floor">바닥 시공사례</a>
+        <a href="cases.html">유튜브 영상</a>
+      </div>
+      <div class="col">
+        <p class="lead">믿을 수 있는 회사인지 보고</p>
+        <a href="about.html">회사소개</a>
+        <a href="about.html#proof">특허증 · 인증서</a>
+        <a href="history.html">연혁</a>
+        <a href="news.html">언론보도</a>
+      </div>
+      <div class="col">
+        <p class="lead">궁금한 건 바로 물어보세요</p>
+        <a href="contact.html">상담 · 견적 문의</a>
+        <a href="contact.html#partner">협약 시공사 모집</a>
+        <a href="faq.html">자주 묻는 질문</a>
+        <a href="catalog.html">제품 카탈로그</a>
+        <a href="download.html">자료실 <small>시방서 PDF</small></a>
+        <span class="tel-line">전화 상담 <b>1599-7041</b></span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ===== 페이지 머리: 위치 + 제목 + 한 줄 설명 ===== -->
+<section class="sub-hero about-hero">
+  <div class="in">
+    <!-- 흰색 회사 로고: 마크는 원래 사이트의 SVG(벡터, 안 깨짐) + 글자는 실제 텍스트 (원래 로고 이미지는 154×40px라 키우면 흐려짐) -->
+    <span class="about-logo" aria-hidden="true"><img src="assets/pentech/images/technology/technology_logo.svg" alt=""><span><b>(주)펜테크</b><small>Paint Technology</small></span></span>
+    <nav class="crumb" aria-label="현재 위치"><a href="index.html">홈</a><span aria-hidden="true">›</span><span>회사소개</span></nav>
+    <h1>지붕·외벽·바닥을 고치는<br>건설보수 전문 기업</h1>
+    <p>2007년부터 방수·보수 공법을 직접 만들고, 드론·AI로 검사하고, 유튜브로 공개합니다.</p>
+  </div>
+</section>
+
+<!-- ===== CEO 인사말 (원래 사이트 about/ceo.html 원문 그대로) ===== -->
+<section class="ceo pt" aria-labelledby="ceoTit">
+  <div class="in ceo-in">
+    <figure class="ceo-ph"><img src="assets/pentech/images/about/ceo/s02_00.webp" alt="(주)펜테크 김진수 대표이사" loading="lazy"></figure>
+    <div class="ceo-txt">
+      <p class="lab">CEO 인사말</p>
+      <h2 class="tit" id="ceoTit">AI로 건물을 읽고,<br>기술로 내일을 지키다.</h2>
+      <p>펜테크는 ‘기술로 건물을 지키는 기업’이라는 분명한 목표 아래 더 안전하고 지속 가능한 도시를 만드는 길을 선택했습니다. 우리는 현장에서 쌓아온 경험과 진정성을 기반으로 AI·드론 기반 진단 기술과 보수 기술을 결합하여 건물 관리의 새로운 표준을 만들어가고 있습니다.</p>
+      <p>펜테크는 앞으로도 정직한 기술, 공정한 파트너십, 그리고 ESG 정신을 실천하는 건강한 혁신 기업으로 성장하겠습니다. 고객 여러분의 신뢰에 깊이 감사드리며, 펜테크는 변함없이 건물의 내일을 지키는 기업이 되겠습니다.</p>
+      <p>감사합니다.</p>
+      <p class="ceo-sign"><small>(주)펜테크</small><b>대표이사 김진수</b></p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 회사 한눈에: 하는 일 3가지 (만든다 · 검사한다 · 보여준다) ===== -->
+<section class="what pt" id="about" aria-labelledby="whatTit">
+  <div class="in">
+    <p class="lab">펜테크는 이런 회사입니다</p>
+    <h2 class="tit" id="whatTit">건물의 지붕·외벽·바닥을<br>고치는 건설보수 전문 기업</h2>
+    <ol class="what-list">
+      <li class="card">
+        <span class="no">01 · 만든다</span>
+        <b>방수·보수 공법을 직접 만듭니다</b>
+        <p>지붕·외벽·바닥에 맞는 5가지 공법을 직접 개발하고 시공합니다.</p>
+        <small>루프가드 · 월터가드 · 펜터가드 · 로드가드 · 폴리우레아</small>
+      </li>
+      <li class="card">
+        <span class="no">02 · 검사한다</span>
+        <b>드론과 AI로 외벽 균열을 검사합니다</b>
+        <p>에어레카가 균열 위치·길이·심각도를 찾아 꼭 필요한 곳만 고칩니다.</p>
+        <small>시공 전·후 비교 리포트 제공</small>
+      </li>
+      <li class="card">
+        <span class="no">03 · 보여준다</span>
+        <b>시공 과정을 영상으로 공개합니다</b>
+        <p>유튜브 옥상남TV에서 대표이사가 공법과 현장을 직접 설명합니다.</p>
+        <small>2020년부터 운영</small>
+      </li>
+    </ol>
+  </div>
+</section>
+<!-- ===== 신뢰 숫자: 엇갈린 2x2 카드 (출처: pentech.kr 회사소개·연혁·협약사 리스트) ===== -->
+<section class="trust" aria-labelledby="trustTit">
+  <div class="in trust-in">
+  <div class="trust-hd">
+    <p class="lab">숫자로 보는 펜테크</p>
+    <h2 class="tit" id="trustTit">믿을 수 있는 이유,<br>숫자로 보여드립니다</h2>
+    <p class="desc">특허·협약 시공사·친환경 인증까지,<br>펜테크가 직접 만들어온 숫자입니다.</p>
+  </div>
+  <ul class="nums">
+    <li class="dark"><b data-to="19">19</b><small>년</small><span>2007년 설립 이후</span></li>
+    <li><b data-to="14">14</b><small>건</small><span>방수·보수 특허 기술</span></li>
+    <li><b data-to="92">92</b><small>곳</small><span>전국 협약 시공사</span></li>
+    <li class="dark"><b data-to="3">3</b><small>종</small><span>환경표지 인증 친환경 제품</span></li>
+  </ul>
+  </div>
+</section>
+<!-- ===== 믿을 수 있는 근거: 특허 · 시험성적 · 인증 · 면허 (출처: pentech.kr 기술공법·인증·연혁) ===== -->
+<section class="docs pt" id="proof" aria-labelledby="docsTit">
+  <div class="in">
+    <p class="lab">믿을 수 있는 근거</p>
+    <h2 class="tit" id="docsTit">말이 아니라<br>서류로 보여드립니다</h2>
+    <p class="desc">펜테크가 실제로 받은 특허증과 인증서입니다. 누르면 크게 볼 수 있습니다.</p>
+    <p class="license"><b>보유 면허</b>도장공사업 · 미장·방수·조적공사업 · 포장공사업 · 건축공사업</p>
+    <div class="ptabs" role="group" aria-label="문서 종류">
+      <button type="button" data-k="all" aria-pressed="true">전체 <span></span></button>
+      <button type="button" data-k="patent" aria-pressed="false">특허증 <span></span></button>
+      <button type="button" data-k="eco" aria-pressed="false">환경표지 인증서 <span></span></button>
+      <button type="button" data-k="mark" aria-pressed="false">상표등록증 <span></span></button>
+    </div>
+    <ul class="papers" id="papers"></ul>
+    <button type="button" class="papers-more" id="papersMore">문서 더 보기 ↓</button>
+    <dialog class="viewer" id="viewer" aria-label="문서 크게 보기"><button type="button" class="viewer-x" aria-label="닫기">×</button><img alt=""><p></p></dialog>
+  </div>
+</section>
+<!-- ===== 검증된 기록: 연혁 핵심 + 함께한 기업 ===== -->
+<section class="proof pt" aria-labelledby="proofTit">
+  <div class="in">
+    <p class="lab">검증된 기록</p>
+    <h2 class="tit" id="proofTit">19년 동안<br>이렇게 걸어왔습니다</h2>
+    <ol class="tl" id="timeline"></ol>
+    <div class="partners">
+      <div>
+        <h3>대형 건설사 협력업체 등록</h3>
+        <p>계룡건설 · 벽산건설 · KR산업</p>
+      </div>
+      <div>
+        <h3>업무협약 (MOU)</h3>
+        <p>노루페인트 · 베트남 하이펙글로벌 · 중국 신생그룹</p>
+      </div>
+      <div>
+        <h3>해외 수출 · 시공</h3>
+        <p>필리핀 방수재 수출 · 필리핀 디모데학교 월터가드 공사</p>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ===== 문의 안내 ===== -->
+<section class="page-cta">
+  <div class="in">
+    <div class="sub-cta">
+      <div><b>어디가 문제인지만 알려주세요</b><span>담당자가 직접 연락드려 맞는 해결 방법과 견적을 안내합니다. 전화 1599-7041</span></div>
+      <a href="contact.html" class="btn point">상담 · 견적 문의하기 →</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="ft">
+  <div class="in">
+    <img src="assets/pentech/images/common/logo_color.webp" alt="(주)펜테크" class="ft-logo">
+    <dl>
+      <dt>상호 · 대표이사</dt><dd>(주)펜테크 · 김진수</dd>
+      <dt>본사 &amp; 기업부설연구소</dt><dd>인천광역시 서해구 보도진로73번길 10</dd>
+      <dt>제2공장</dt><dd>인천광역시 서해구 백범로810번길 27-1</dd>
+      <dt>고객문의</dt><dd>1599-7041</dd>
+    </dl>
+    <p class="sns"><a href="https://www.youtube.com/@roofmanTV" target="_blank" rel="noopener">유튜브 옥상남TV</a><a href="https://blog.naver.com/p5727804" target="_blank" rel="noopener">네이버 블로그</a></p>
+    <p class="copy">Copyright 펜테크. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- 화면에 항상 떠 있는 문의 버튼 (PC) / 하단 고정 바 (모바일) -->
+<a href="contact.html" class="float-btn">문의하기</a>
+<div class="mbar">
+  <span class="mbar-tel">☎ 1599-7041</span>
+  <a href="contact.html" class="btn point">문의하기</a>
+</div>
+
+<script src="js/common.js?v=20261221g"></script>
+<script src="js/main.js?v=20261221g"></script>
+</body>
+</html>
